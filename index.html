@@ -5,6 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PublicitySites.com — Professional Websites Built in 24 Hours</title>
   <meta name="description" content="Call us, tell us what you want, and we'll build your professional website in 24 hours. Starting at $750. Local businesses across the US." />
+  <link rel="canonical" href="https://publicitysites.com/" />
+  <meta name="theme-color" content="#0F1B2D" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://publicitysites.com/" />
+  <meta property="og:site_name" content="PublicitySites.com" />
+  <meta property="og:title" content="PublicitySites.com — Professional Websites Built in 24 Hours" />
+  <meta property="og:description" content="Call us, tell us what you want, and we build your entire professional website overnight. Starting at $750." />
+  <meta property="og:image" content="https://publicitysites.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PublicitySites.com — Professional Websites Built in 24 Hours" />
+  <meta name="twitter:description" content="Call us, tell us what you want, and we build your entire professional website overnight. Starting at $750." />
+  <meta name="twitter:image" content="https://publicitysites.com/og-image.png" />
+
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -12,19 +32,19 @@
 <!-- NAV -->
 <nav>
   <a class="nav-logo" href="#">
-    <img src="logo.png" alt="PublicitySites" class="nav-logo-img" />
+    <img src="logo-light.png" alt="PublicitySites" class="nav-logo-img" width="1000" height="253" />
   </a>
   <div class="nav-links">
     <a href="#styles">Browse Styles</a>
     <a href="#pricing">Pricing</a>
   </div>
-  <a class="nav-cta" href="tel:3606050692">📞 Call Now — Free Consult</a>
+  <a class="nav-cta" href="tel:3606050692">📞 Call Now<span class="nav-cta-long"> — Free Consult</span></a>
 </nav>
 
 <!-- HERO -->
 <section class="hero">
   <div class="hero-inner">
-    <img src="logo.png" alt="PublicitySites" class="hero-logo" />
+    <img src="logo-light.png" alt="PublicitySites" class="hero-logo" width="1000" height="253" fetchpriority="high" />
     <div class="hero-badge">✦ Professional Websites · Built in 24 Hours · Starting at $750</div>
     <h1>Your Business,<br/><span>Online by Tomorrow.</span></h1>
     <p>Call us, tell us what you want, and we build your entire professional website overnight. No tech skills. No hassle. Guaranteed.</p>
@@ -448,7 +468,7 @@
 
 <!-- FOOTER -->
 <footer>
-  <p><img src="logo.png" alt="PublicitySites" style="height:36px;vertical-align:middle;margin-right:8px;" /> Professional websites for local businesses · 24-hour delivery</p>
+  <p><img src="logo-light.png" alt="PublicitySites" width="1000" height="253" style="height:36px;width:auto;vertical-align:middle;margin-right:8px;" /> Professional websites for local businesses · 24-hour delivery</p>
   <p style="margin-top:0.5rem;">© 2026 PublicitySites.com · <a href="tel:3606050692">(360) 605-0692</a> · <a href="mailto:firwtroffice@gmail.com">firwtroffice@gmail.com</a></p>
 </footer>
 
@@ -483,6 +503,26 @@
     });
     dotsContainer.querySelectorAll('.cdot').forEach((d, i) => d.classList.toggle('active', i === closest));
   }
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "PublicitySites.com",
+  "description": "Professional websites for local businesses, built in 24 hours. Starting at $750.",
+  "url": "https://publicitysites.com/",
+  "logo": "https://publicitysites.com/logo.png",
+  "image": "https://publicitysites.com/og-image.png",
+  "telephone": "+1-360-605-0692",
+  "email": "firwtroffice@gmail.com",
+  "priceRange": "$500-$750",
+  "areaServed": {
+    "@type": "Country",
+    "name": "United States"
+  },
+  "serviceType": "Website design and development"
+}
 </script>
 
 </body>

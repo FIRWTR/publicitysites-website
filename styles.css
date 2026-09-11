@@ -308,4 +308,9 @@ footer a:hover { color: var(--blue-light); }
 }
 @media (max-width: 600px) {
   .style-card { min-width: 300px; max-width: 300px; }
+  /* The logo plus the full-length CTA overflowed the viewport on phones. */
+  nav { padding: 0 1rem; height: 64px; gap: 0.5rem; }
+  .nav-logo-img { height: 34px; }
+  .nav-cta { padding: 0.55rem 0.9rem; font-size: 0.8rem; }
+  .nav-cta-long { display: none; }
 }

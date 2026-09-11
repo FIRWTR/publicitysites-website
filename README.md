@@ -17,25 +17,27 @@ Edit and open `index.html` in a browser — that's the whole workflow.
 
 ## Deployment
 
-Pushing to `master` publishes the site through `.github/workflows/deploy.yml`
-(GitHub Pages). Two one-time setup steps are required before the first deploy:
+Hosted on **Vercel**. `publicitysites.com` already has its DNS pointed there
+(A records on `76.76.21.21`, nameservers at TopDNS), so no DNS changes are
+needed — the domain just has to be attached to the Vercel project.
 
-1. **Enable Pages** — repo Settings → Pages → Source: **GitHub Actions**.
-2. **Point the domain** — at the registrar for `publicitysites.com`, create:
+One-time setup:
 
-   | Type | Name | Value |
-   | --- | --- | --- |
-   | A | `@` | `185.199.108.153` |
-   | A | `@` | `185.199.109.153` |
-   | A | `@` | `185.199.110.153` |
-   | A | `@` | `185.199.111.153` |
-   | CNAME | `www` | `firwtr.github.io` |
+1. In Vercel, **Add New → Project** and import `FIRWTR/publicitysites-website`.
+2. Framework preset: **Other**. No build command, no output directory — the
+   repo root is the site.
+3. Project **Settings → Domains** → add `publicitysites.com` and
+   `www.publicitysites.com`.
 
-   The `CNAME` file in this repo tells Pages to serve the custom domain. Once DNS
-   resolves, tick **Enforce HTTPS** in Settings → Pages.
+After that, every push to `master` deploys automatically, and pull requests get
+their own preview URL.
 
-DNS can take a few hours to propagate. Until then the site is live at
-`https://firwtr.github.io/publicitysites-website/`.
+`vercel.json` sets clean URLs, a day of image caching, and two security headers.
+`404.html` is served for unknown paths automatically.
+
+> If Vercel says the domain is already in use by another project, it's attached
+> to a different Vercel account — the one whose DNS records are live now. Either
+> remove it from that account, or repoint the A records at the registrar.
 
 ## Contact details in the page
 

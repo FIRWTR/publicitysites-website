@@ -228,5 +228,6 @@ opens Remotion Studio with every template in both sizes and sample content.
 - **Robot voice or no voice**: the ElevenLabs key is missing from `.env`.
 - **Wrong font**: check the spelling of `font` against fonts.google.com.
 - **First render is slow**: Remotion downloads its own browser once.
-- **Finished videos are not in git**: on purpose, they are large. Only
-  `test-*` files in `output/` are tracked.
+- **Finished videos and footage are not in git**: on purpose. They are large,
+  this repository is public, and footage often shows customers or children.
+  Keep originals in Dropbox and copy what you need into `footage/`.

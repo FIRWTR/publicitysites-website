@@ -1,33 +1,20 @@
 {
-  "_how_to_fill_this_in": "Replace every value below. Colors are hex codes. font is any Google Font name. logo is a file you put in this brand folder (PNG with a transparent background works best). Delete address or hours if they do not apply.",
-  "name": "Little School",
-  "tagline": "Your tagline here",
+  "name": "Teresa's Little School",
+  "tagline": "The grace to grow",
   "colors": {
-    "primary": "#2D6CDF",
-    "secondary": "#FFC83D",
-    "accent": "#FFE066",
-    "background": "#10203F",
+    "primary": "#122840",
+    "secondary": "#F1E7D3",
+    "accent": "#F7C948",
+    "background": "#0B1D30",
     "text": "#FFFFFF"
   },
-  "font": "Nunito",
-  "logo": "logo.svg",
-  "phone": "(555) 555-0100",
-  "website": "example.com",
+  "font": "Fraunces",
+  "logo": "logo.png",
+  "phone": "(360) 768-7773",
+  "website": "teresaslittleschool.com",
   "callToAction": "Book a tour today!",
-  "address": "123 Main Street, Your Town",
-  "hours": [
-    {
-      "days": "Monday to Friday",
-      "hours": "9am to 5pm"
-    },
-    {
-      "days": "Saturday and Sunday",
-      "hours": "Closed"
-    }
-  ],
-  "hashtags": [
-    "YourTown",
-    "Preschool"
-  ],
+  "address": "419 E Cedar Ave, Suite B-206, La Center, WA",
+  "hours": [],
+  "hashtags": ["LaCenterWA", "ClarkCountyWA", "PrivateSchool", "Preschool", "Homeschool"],
   "voiceId": ""
 }

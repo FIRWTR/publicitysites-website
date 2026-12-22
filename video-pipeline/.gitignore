@@ -16,3 +16,9 @@ clients/*/output/*
 !clients/*/output/test-*
 
 .DS_Store
+
+# Client footage stays off git. This repository is public, and footage
+# often shows customers, staff or children. Keep the originals in Dropbox.
+clients/*/footage/*
+!clients/*/footage/.gitkeep
+!clients/*/footage/placeholder-*

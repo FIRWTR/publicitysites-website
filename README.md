@@ -44,3 +44,10 @@ their own preview URL.
 Phone `(360) 605-0692` and email `firwtroffice@gmail.com` appear in several
 places (nav, hero, pricing cards, bottom CTA, footer, and the JSON-LD block at
 the end of `index.html`). Update all of them together if either changes.
+
+## Video pipeline
+
+`video-pipeline/` holds the short-form video production pipeline (Remotion,
+ElevenLabs, FFmpeg) used to make client shorts. It is separate from the
+website and excluded from the Vercel deploy by `.vercelignore`. See
+`video-pipeline/README.md`.

@@ -1,0 +1,21 @@
+{
+  "template": "promo",
+  "topic": null,
+  "hook": "Looking for a preschool?",
+  "body": [
+    "This is a test video with placeholder pictures.",
+    "Add real photos and your brand details.",
+    "Your message goes right here."
+  ],
+  "cta": "Book a tour today!",
+  "extras": {},
+  "caption": "Looking for a preschool? This is a test video with placeholder pictures. Book a tour today! (555) 555-0100 | example.com",
+  "hashtags": [
+    "#YourTown",
+    "#Preschool",
+    "#LittleSchool",
+    "#ShopLocal",
+    "#SmallBusiness",
+    "#SupportLocal"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "publicitysites-video-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Short-form video pipeline for PublicitySites.com clients (Remotion + ElevenLabs + FFmpeg)",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "new-short": "./bin/new-short.mjs"
+  },
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "new-short": "node bin/new-short.mjs",
+    "batch": "node bin/new-short.mjs --batch",
+    "new-client": "node bin/new-client.mjs",
+    "test-renders": "node bin/test-renders.mjs",
+    "gen-audio": "node bin/gen-audio.mjs",
+    "placeholders": "node bin/make-placeholders.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
+    "@remotion/bundler": "^4.0.551",
+    "@remotion/cli": "^4.0.551",
+    "@remotion/media": "^4.0.551",
+    "@remotion/renderer": "^4.0.551",
+    "dotenv": "^18.0.10",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  }
+}

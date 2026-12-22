@@ -1,0 +1,33 @@
+{
+  "_how_to_fill_this_in": "Replace every value below. Colors are hex codes. font is any Google Font name. logo is a file you put in this brand folder (PNG with a transparent background works best). Delete address or hours if they do not apply.",
+  "name": "Chilly's",
+  "tagline": "Your tagline here",
+  "colors": {
+    "primary": "#B3261E",
+    "secondary": "#FF8A3D",
+    "accent": "#FFD166",
+    "background": "#1A0F0D",
+    "text": "#FFFFFF"
+  },
+  "font": "Montserrat",
+  "logo": "logo.svg",
+  "phone": "(555) 555-0100",
+  "website": "example.com",
+  "callToAction": "Stop by today!",
+  "address": "123 Main Street, Your Town",
+  "hours": [
+    {
+      "days": "Monday to Saturday",
+      "hours": "11am to 9pm"
+    },
+    {
+      "days": "Sunday",
+      "hours": "Closed"
+    }
+  ],
+  "hashtags": [
+    "YourTown",
+    "Foodie"
+  ],
+  "voiceId": ""
+}

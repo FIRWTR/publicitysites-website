@@ -1,0 +1,33 @@
+{
+  "_how_to_fill_this_in": "Replace every value below. Colors are hex codes. font is any Google Font name. logo is a file you put in this brand folder (PNG with a transparent background works best). Delete address or hours if they do not apply.",
+  "name": "Little School",
+  "tagline": "Your tagline here",
+  "colors": {
+    "primary": "#2D6CDF",
+    "secondary": "#FFC83D",
+    "accent": "#FFE066",
+    "background": "#10203F",
+    "text": "#FFFFFF"
+  },
+  "font": "Nunito",
+  "logo": "logo.svg",
+  "phone": "(555) 555-0100",
+  "website": "example.com",
+  "callToAction": "Book a tour today!",
+  "address": "123 Main Street, Your Town",
+  "hours": [
+    {
+      "days": "Monday to Friday",
+      "hours": "9am to 5pm"
+    },
+    {
+      "days": "Saturday and Sunday",
+      "hours": "Closed"
+    }
+  ],
+  "hashtags": [
+    "YourTown",
+    "Preschool"
+  ],
+  "voiceId": ""
+}

@@ -1,0 +1,6 @@
+# The website deploys from the repo root. Keep the video pipeline, client
+# files and agent tooling out of the public site.
+video-pipeline
+.claude
+.mcp.json
+skills-lock.json

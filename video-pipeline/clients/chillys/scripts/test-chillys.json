@@ -1,0 +1,21 @@
+{
+  "template": "promo",
+  "topic": null,
+  "hook": "Hungry yet?",
+  "body": [
+    "This is a test video with placeholder pictures.",
+    "Add real photos and your brand details.",
+    "Your message goes right here."
+  ],
+  "cta": "Stop by today!",
+  "extras": {},
+  "caption": "Hungry yet? This is a test video with placeholder pictures. Stop by today! (555) 555-0100 | example.com",
+  "hashtags": [
+    "#YourTown",
+    "#Foodie",
+    "#Chillys",
+    "#ShopLocal",
+    "#SmallBusiness",
+    "#SupportLocal"
+  ]
+}

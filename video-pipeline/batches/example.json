@@ -1,0 +1,35 @@
+{
+  "defaults": {
+    "voice": "auto"
+  },
+  "shorts": [
+    {
+      "client": "little-school",
+      "template": "promo",
+      "topic": "Fall enrollment is open"
+    },
+    {
+      "client": "little-school",
+      "template": "spotlight",
+      "title": "Ms. Rivera",
+      "subtitle": "Lead teacher",
+      "script": "Meet Ms. Rivera. She has been teaching our youngest learners for ten years. Come say hello. Book a tour today!"
+    },
+    {
+      "client": "chillys",
+      "template": "testimonial",
+      "quote": "Replace this with a real customer review. Use their exact words.",
+      "author": "First name L."
+    },
+    {
+      "client": "chillys",
+      "template": "evergreen"
+    },
+    {
+      "client": "chillys",
+      "template": "promo",
+      "topic": "New lunch specials every weekday",
+      "format": "wide"
+    }
+  ]
+}

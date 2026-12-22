@@ -171,6 +171,19 @@ npm run gen-audio -- music "upbeat acoustic, friendly, no vocals" --client chill
 npm run gen-audio -- sfx "fast cinematic whoosh"
 ```
 
+## Free placeholder voice (Piper)
+
+No ElevenLabs key yet, or just checking timing? Piper is a free voice that
+runs on your own computer and sounds much better than the built-in robot voice.
+
+1. `pip install piper-tts`
+2. Download a voice from huggingface.co/rhasspy/piper-voices (the `.onnx` file
+   and its `.onnx.json`, for example `en_US-amy-medium`).
+3. In `.env`, set `PIPER_MODEL=` to the path of the `.onnx` file.
+
+It is used automatically when there is no ElevenLabs key, or any time you add
+`--voice system`. Swap to ElevenLabs for the version you post.
+
 ## What it costs
 
 - **Voiceover**: a 15 to 20 second short is about 250 to 350 characters. On the

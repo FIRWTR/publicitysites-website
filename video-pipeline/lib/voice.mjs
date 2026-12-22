@@ -108,9 +108,39 @@ const systemVoice = async (text, outFile) => {
 };
 
 /**
+ * Piper: a free voice that runs on this computer and sounds far better than
+ * the built-in robot voices. Used when PIPER_MODEL in .env points at a voice
+ * file (see README). Each sentence is spoken separately so we know exactly
+ * when each one starts, which keeps the captions in step.
+ */
+const piperVoice = async (text, outFile) => {
+  const model = process.env.PIPER_MODEL;
+  const bin = process.env.PIPER_BIN || "piper";
+  if (!model || !fs.existsSync(model) || !(fs.existsSync(bin) || hasCommand(bin))) return null;
+  const sentences = text.match(/[^.!?]+[.!?]+|[^.!?]+$/g).map((t) => t.trim()).filter(Boolean);
+  const gap = 0.28; // pause between sentences
+  const words = [];
+  const parts = [];
+  let t = 0;
+  for (const [i, sentence] of sentences.entries()) {
+    const wav = outFile.replace(/\.mp3$/, `.part${i}.wav`);
+    execFileSync(bin, ["--model", model, "--output_file", wav], { input: sentence, stdio: ["pipe", "ignore", "ignore"] });
+    const d = await mediaDuration(wav);
+    for (const w of estimateWords(sentence, d - 0.12)) words.push({ text: w.text, start: t + 0.04 + w.start, end: t + 0.04 + w.end });
+    parts.push(wav);
+    t += d + gap;
+  }
+  const inputs = parts.flatMap((f) => ["-i", f]);
+  const chain = parts.map((_, i) => `[${i}:a]apad=pad_dur=${gap}[p${i}]`).join(";");
+  await ffmpeg([...inputs, "-filter_complex", `${chain};${parts.map((_, i) => `[p${i}]`).join("")}concat=n=${parts.length}:v=0:a=1,loudnorm=I=-16:TP=-1.5[out]`, "-map", "[out]", "-ar", "44100", "-b:a", "160k", outFile]);
+  for (const f of parts) fs.rmSync(f);
+  return words;
+};
+
+/**
  * Makes the voiceover and works out when each word is spoken.
- * Order of preference: ElevenLabs (if a key is set), the computer's built-in
- * voice, then silence with estimated timing.
+ * Order of preference: ElevenLabs (if a key is set), Piper (if set up), the
+ * computer's built-in voice, then silence with estimated timing.
  * Returns { file | null, words, durationSec, engine }.
  */
 export const makeVoiceover = async ({ text, voiceId, outFile, mode = "auto" }) => {
@@ -126,6 +156,11 @@ export const makeVoiceover = async ({ text, voiceId, outFile, mode = "auto" }) =
 
   if (mode !== "silent") {
     if (mode === "auto") log("No ELEVENLABS_API_KEY in .env, so trying the computer's built-in voice instead.");
+    const piperWords = await piperVoice(text, outFile);
+    if (piperWords) {
+      log("Voiceover by Piper (free local voice, placeholder quality).");
+      return { file: outFile, words: piperWords, durationSec: await mediaDuration(outFile), engine: "piper" };
+    }
     if (await systemVoice(text, outFile)) {
       const durationSec = await mediaDuration(outFile);
       log("Voiceover by the system voice (placeholder quality).");
